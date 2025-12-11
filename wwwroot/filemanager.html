@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudStorage - File Manager</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="filemanager-box">
+            <div class="header">
+                <h1>CloudStorage</h1>
+                <p id="userInfo">Loading...</p>
+            </div>
+            
+            <div class="create-file-section">
+                <h2>Create New File</h2>
+                <form id="createFileForm">
+                    <div class="form-group">
+                        <label for="fileName">File Name:</label>
+                        <input type="text" id="fileName" name="fileName" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="fileType">File Extension:</label>
+                        <input type="text" id="fileType" name="fileType" placeholder=".txt, .pdf, .jpg, etc." required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="fileSize">File Size (KB):</label>
+                        <input type="number" id="fileSize" name="fileSize" min="1" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-create">Create File</button>
+                </form>
+            </div>
+            
+            <div class="files-section">
+                <h2>My Files</h2>
+                <div class="files-scroll">
+                    <table id="filesTable">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Type</th>
+                                <th>Size (KB)</th>
+                                <th>Created At</th>
+                            </tr>
+                        </thead>
+                        <tbody id="filesTableBody">
+                        </tbody>
+                    </table>
+                    <div id="emptyMessage" class="empty-message">No files found</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/filemanager.js"></script>
+</body>
+</html>
+

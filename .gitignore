@@ -1,0 +1,22 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# ASP.NET Core
+**/appsettings.json
+**/appsettings.Development.json
+**/appsettings.Local.json

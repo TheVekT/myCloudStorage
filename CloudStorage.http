@@ -1,0 +1,12 @@
+@CloudStorage_HostAddress = http://localhost:5295
+
+POST {{CloudStorage_HostAddress}}/api/users
+Content-Type: application/json
+
+{
+  "username": "mySimpleUser",
+  "email": "simple@example.com",
+  "password": "supersecretpassword123"
+}
+
+###
